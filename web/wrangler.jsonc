@@ -8,8 +8,7 @@
     {
       "binding": "DB",
       "database_name": "album-tracker",
-      // Replace with the id printed by `wrangler d1 create album-tracker`.
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "fb6f92ec-245c-4ba7-8abf-51d3ddc40f34",
       "migrations_dir": "migrations"
     }
   ],
@@ -25,8 +24,8 @@
   "vars": {
     // IANA zone used for "today" and the 9am reminder time. Change to yours.
     "TIMEZONE": "Australia/Sydney",
-    "GOOGLE_CLIENT_ID": "",
-    "SPOTIFY_CLIENT_ID": "",
+    "GOOGLE_CLIENT_ID": "75763968105-bg3l7gv584833qpv4k0fctj1luhih1bs.apps.googleusercontent.com",
+    "SPOTIFY_CLIENT_ID": "58798f6a30bb4c32bcab8f7b5bc50d31",
     "GOOGLE_CALENDAR_ID": "primary",
     "ACCESS_TEAM_DOMAIN": "your-team.cloudflareaccess.com",
     "ACCESS_AUD": ""
