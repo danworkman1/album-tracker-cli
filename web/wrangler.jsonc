@@ -4,6 +4,9 @@
   "main": "src/index.js",
   "compatibility_date": "2026-11-01",
   "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  // Preview URLs aren't covered by the Access app, so there's nothing to gain from them.
+  "preview_urls": false,
   "d1_databases": [
     {
       "binding": "DB",
@@ -27,7 +30,7 @@
     "GOOGLE_CLIENT_ID": "75763968105-bg3l7gv584833qpv4k0fctj1luhih1bs.apps.googleusercontent.com",
     "SPOTIFY_CLIENT_ID": "58798f6a30bb4c32bcab8f7b5bc50d31",
     "GOOGLE_CALENDAR_ID": "primary",
-    "ACCESS_TEAM_DOMAIN": "your-team.cloudflareaccess.com",
-    "ACCESS_AUD": ""
+    "ACCESS_TEAM_DOMAIN": "danielworkman.cloudflareaccess.com",
+    "ACCESS_AUD": "4a1c40411b64f7eb6f2440525afd4c8983cbf50bf5cb7e6ae12911b55aaaa372"
   }
 }
