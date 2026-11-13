@@ -73,8 +73,6 @@ function releaseRow(release) {
   const title = el('span', { text: `${release.artist} – ${release.album}` });
   const main = el('div', { className: 'main' }, [title]);
   if (release.isNew) main.append(el('span', { className: 'badge', text: 'New' }));
-  const meta = [release.genre, release.label].filter(Boolean).join(' · ');
-  if (meta) main.append(el('span', { className: 'meta', text: meta }));
 
   const button = el('button', { className: 'add', text: release.added ? 'Added' : 'Add', attrs: { type: 'button' } });
   button.disabled = release.added;
