@@ -96,10 +96,11 @@ function renderFollowed() {
 
 function renderAll() {
   const needle = $('filter').value.trim().toLowerCase();
-  const sorted = [...state.releases].sort((a, b) => a.artist.localeCompare(b.artist) || a.album.localeCompare(b.album));
-  const shown = needle ? sorted.filter((r) => `${r.artist} ${r.album}`.toLowerCase().includes(needle)) : sorted;
+  // Keep the server's order: soonest release first, then artist.
+  const all = state.releases;
+  const shown = needle ? all.filter((r) => `${r.artist} ${r.album}`.toLowerCase().includes(needle)) : all;
   $('all').replaceChildren(...shown.map(releaseRow));
-  $('all-count').textContent = `(${shown.length}${needle ? ` of ${sorted.length}` : ''})`;
+  $('all-count').textContent = `(${shown.length}${needle ? ` of ${all.length}` : ''})`;
 }
 
 function render() {
